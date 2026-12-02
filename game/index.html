@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Coral Cliff Plots - a seaside gardening game</title>
+<style>
+  body { margin: 0; background: #0b5563; font-family: sans-serif; color: #f7f3e8; text-align: center; }
+  canvas { display: block; margin: 0 auto; background: #7fd1dc; width: 1280px; height: 720px; }
+  .bar { padding: 6px 0 10px; }
+  button { background: #ff7f6b; color: #fff; border: 0; border-radius: 6px; padding: 8px 22px; font-size: 16px; cursor: pointer; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<div class="bar">
+  <button id="end-day" type="button">End Day</button>
+  <span>Keys 1-4 pick a tool (seed, watering can, harvest, info). Click beds, seed rows and harvest rows.</span>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
